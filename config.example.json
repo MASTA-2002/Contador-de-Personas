@@ -1,0 +1,78 @@
+{
+  "camara": {
+    "tipo": "usb",
+    "fuente": 0,
+    "url": "",
+    "archivo": "",
+    "backend": "auto",
+    "ancho": 1280,
+    "alto": 720,
+    "fps": 0,
+    "reconectar": true,
+    "reintentos_max": 0,
+    "espera_reconexion_seg": 3.0,
+    "timeout_apertura_seg": 10.0,
+    "nombre": "camara_principal"
+  },
+  "base_datos": {
+    "backend": "mysql",
+    "host": "127.0.0.1",
+    "puerto": 3306,
+    "usuario": "root",
+    "password": "",
+    "nombre_bd": "practica",
+    "timeout_conexion_seg": 5,
+    "sqlite_archivo": "personas.db",
+    "id_entidad": 1,
+    "nombre_entidad": "Camara Contador"
+  },
+  "deteccion": {
+    "modelo": "yolov8n.pt",
+    "confianza_min": 0.45,
+    "iou": 0.5,
+    "imgsz": 640,
+    "tracker": "bytetrack.yaml",
+    "clases": [
+      0
+    ]
+  },
+  "conteo": {
+    "orientacion_linea": "horizontal",
+    "posicion_relativa": 0.5,
+    "margen_error": 40,
+    "cooldown_reconteo_seg": 5.0
+  },
+  "analisis": {
+    "habilitar_genero": true,
+    "habilitar_edad": true,
+    "habilitar_altura": true,
+    "solo_cuerpo_completo": true
+  },
+  "reid": {
+    "habilitar": true,
+    "umbral_similitud": 0.62,
+    "umbral_solo_cuerpo": 0.9,
+    "margen_ambiguedad": 0.05,
+    "max_galeria": 500,
+    "ttl_seg": 1800,
+    "peso_rostro": 0.6,
+    "peso_cuerpo": 0.4
+  },
+  "altura": {
+    "metodo": "referencia",
+    "altura_persona_referencia_cm": 170.0,
+    "bbox_alto_referencia_px": 400.0,
+    "fov_horizontal_grados": 70.0,
+    "altura_camara_cm": 250.0,
+    "inclinacion_camara_grados": 15.0
+  },
+  "interfaz": {
+    "mostrar_ventana": true,
+    "guardar_recortes": false,
+    "carpeta_recortes": "recortes"
+  },
+  "registro": {
+    "nivel": "INFO",
+    "archivo": ""
+  }
+}

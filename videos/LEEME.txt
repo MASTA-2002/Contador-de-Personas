@@ -1,0 +1,13 @@
+Carpeta de videos para analizar
+================================
+
+Copia aqui los videos que quieras escanear (.mp4, .avi, .mov, .mkv, .wmv,
+.m4v, .webm, .mpg, .mpeg) y ejecuta:
+
+    analizar_videos.bat              (Windows: abre un selector de videos)
+    python main.py --video           (analiza TODOS los videos de esta carpeta)
+
+Cada video se guarda como una sesion de conteo propia en la base de datos.
+Pulsa ESC en la ventana para detener el analisis.
+
+Los videos de esta carpeta no se suben a git (ver .gitignore).

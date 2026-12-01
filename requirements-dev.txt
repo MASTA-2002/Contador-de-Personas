@@ -1,0 +1,6 @@
+# Herramientas de desarrollo (opcionales). Las pruebas usan unittest (incluido).
+-r requirements.txt
+pyflakes>=3.0
+# Solo para regenerar el informe con generar_informe.py:
+matplotlib>=3.7
+python-docx>=1.1

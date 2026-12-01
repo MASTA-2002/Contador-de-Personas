@@ -1,0 +1,27 @@
+# Configuración local con credenciales: NO compartir. Usa config.example.json.
+config.json
+.env
+
+# Entornos virtuales y cachés
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Datos generados en ejecución
+*.db
+*.db-journal
+recortes/
+*.log
+runs/
+
+# Archivos temporales de Office / editores
+~$*
+.claude/settings.local.json
+
+# Videos que el usuario pone para analizar (pueden ser pesados o privados)
+videos/*
+!videos/LEEME.txt
+
+# Vistas previas generadas del informe
+_preview_*.png
