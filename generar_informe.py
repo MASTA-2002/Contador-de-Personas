@@ -180,7 +180,7 @@ def fig_sesiones():
     plt.tight_layout(); p = os.path.join(FIG, "fig5_sesiones.png")
     fig.savefig(p, dpi=200, bbox_inches="tight"); plt.close(fig); return p
 
-ER_PNG = r"C:\Users\canda\Documents\Universidad 2026\I SEMESTRE\Implementacion BASE se datos II\JIC\Proyecto\Diagrama Entidad-Relacion Contador de personas.drawio.png"
+ER_PNG = os.environ.get("ER_PNG", os.path.join(FIG, "fig2_er.png"))
 
 # ================= FIGURA: Modelo relacional derivado =================
 def fig_relacional():
